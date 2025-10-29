@@ -9,7 +9,7 @@
     "start": "next start"
   },
   "dependencies": {
-    "@auth/core": "^0.40.0",
+    "@auth/core": "^0.34.2",
     "@emotion/is-prop-valid": "^1.4.0",
     "appwrite": "^20.1.0",
     "class-variance-authority": "^0.7.1",
